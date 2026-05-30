@@ -1,16 +1,43 @@
-## Hi there 👋
+# Regus Digital Solutions
 
-<!--
-**regus-digital-solutions/regus-digital-solutions** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Us
 
-Here are some ideas to get you started:
+Regus Digital Solutions is a web development and digital solutions company focused on creating professional websites, business portals, and custom online solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Services
+
+- WordPress Website Development
+- Elementor Website Design
+- WooCommerce Store Setup
+- Website Migration
+- Domain & Hosting Management
+- Landing Page Development
+- Website Maintenance
+
+### Technologies
+
+- WordPress
+- Elementor
+- WooCommerce
+- HTML
+- CSS
+- JavaScript
+- PHP
+- cPanel
+- GitHub
+
+### Current Projects
+
+- FurStay Pet Boarding
+- Business Website Development
+- Digital Branding Solutions
+
+### Contact
+
+📧 Email: furstay1@gmail.com
+
+📍 Greater Noida, Uttar Pradesh, India
+
+---
+
+Building reliable digital solutions for businesses.
